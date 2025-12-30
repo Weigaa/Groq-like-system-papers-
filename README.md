@@ -5,7 +5,7 @@
 
 3.https://groq.com/blog/from-speed-to-scale-how-groq-is-optimized-for-moe-other-large-models
 
-4.https://medium.com/the-low-end-disruptor/groqs-deterministic-architecture-is-rewriting-the-physics-of-ai-inference-bb132675dce4
+4.https://hackernoon.com/groqs-deterministic-architecture-is-rewriting-the-physics-of-ai-inference
 
 5.https://ts2.tech/en/groqs-6-9-b-ai-chip-surge-inside-the-inference-revolution/
 
@@ -20,5 +20,3 @@
 10.https://groq.com/customer-stories/mem0-redefines-ai-memory-with-real-time-performance-on-groqcloud
 
 11.https://www.cerebras.ai/blog/cerebras-cs-3-vs-groq-lpu
-
-12.https://hackernoon.com/groqs-deterministic-architecture-is-rewriting-the-physics-of-ai-inference
